@@ -1,0 +1,35 @@
+{% extends 'fitness/base.html' %}
+
+{% block title %}Fitness Gym | Supplements{% endblock %}
+
+{% block content %}
+<style>
+    .supplement-card {
+        border-color: var(--line);
+    }
+    .supplement-card:hover {
+        border-color: var(--accent-lime);
+    }
+    .supplement-card h2 {
+        color: var(--accent-lime);
+    }
+</style>
+
+<h1>SUPPLEMENTS & NUTRITION</h1>
+<p class="lead">Simple, verified physical essentials to support your training routine. Consult with our staff for advice.</p>
+
+<section class="grid" aria-label="Supplement categories">
+    <article class="card supplement-card">
+        <h2>PROTEIN</h2>
+        <p>Useful for meeting daily protein targets, accelerating tissue repair, and supporting hypertrophic muscle recovery after intense sessions.</p>
+    </article>
+    <article class="card supplement-card">
+        <h2>CREATINE</h2>
+        <p>A thoroughly researched addition to optimize muscular power, cellular hydration, and speed up overall short-burst energy output.</p>
+    </article>
+    <article class="card supplement-card">
+        <h2>HYDRATION</h2>
+        <p>Essential minerals, critical electrolytes, and proper cellular hydration strategies to combat fluid loss and support endurance limits.</p>
+    </article>
+</section>
+{% endblock %}

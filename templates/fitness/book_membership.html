@@ -1,0 +1,22 @@
+{% extends 'fitness/base.html' %}
+{% block title %}Fitness Gym | Book {{ plan_name }}{% endblock %}
+{% block content %}
+<style>
+    .booking-card { max-width: 520px; margin: 40px auto; padding: 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
+    .form-group { display: flex; flex-direction: column; gap: 8px; margin: 20px 0; }
+    .form-group label { color: var(--muted); font-size: 13px; text-transform: uppercase; }
+    .form-control { padding: 13px 16px; border: 1px solid var(--line); border-radius: 6px; background: rgba(255,255,255,.03); color: var(--ink); font: inherit; }
+    .selected-plan { color: var(--accent-lime); }
+</style>
+<div class="booking-card">
+    <h1>BOOK MEMBERSHIP</h1>
+    <p>You selected the <strong class="selected-plan">{{ plan_name }}</strong> plan.</p>
+    {% if error %}<div class="alert">{{ error }}</div>{% endif %}
+    <form method="post">
+        {% csrf_token %}
+        <div class="form-group"><label for="name">Your Name</label><input class="form-control" id="name" name="name" value="{{ request.POST.name }}" required maxlength="120"></div>
+        <div class="form-group"><label for="phone">Phone Number</label><input class="form-control" id="phone" name="phone" type="tel" value="{{ request.POST.phone }}" required maxlength="20"></div>
+        <button class="btn-primary" type="submit" style="width:100%">Confirm Booking</button>
+    </form>
+</div>
+{% endblock %}

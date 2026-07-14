@@ -1,0 +1,50 @@
+{% extends 'fitness/base.html' %}
+
+{% block title %}Fitness Gym | About Us{% endblock %}
+
+{% block content %}
+<style>
+    .about-section {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+    .about-section h1 {
+        margin-bottom: 24px;
+        font-size: 40px;
+    }
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-top: 40px;
+    }
+    .about-item {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 32px;
+    }
+    .about-item h3 {
+        font-family: var(--font-display);
+        color: var(--accent-lime);
+        margin-bottom: 12px;
+        font-size: 20px;
+    }
+</style>
+
+<div class="about-section">
+    <h1>ABOUT CYBERFIT</h1>
+    <p class="lead">We are committed to helping you reach your full potential through biomechanics, physical metrics, and elite strength training.</p>
+    
+    <div class="about-grid">
+        <div class="about-item">
+            <h3>OUR VISION</h3>
+            <p>At CyberFit, we believe fitness is a scientific process. Our mission is to create a welcoming, motivating environment where everyone—from beginners to seasoned athletes—can build strength, confidence, and lifelong health.</p>
+        </div>
+        <div class="about-item">
+            <h3>ELITE FACILITIES</h3>
+            <p>Our training floors are equipped with premium machinery, biometric monitoring sensors, and dynamic conditioning areas designed to maximize efficiency and safety.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends 'fitness/base.html' %}
+{% block title %}Fitness Gym | Booking Confirmed{% endblock %}
+{% block content %}
+<div class="card" style="max-width:600px;margin:60px auto;text-align:center">
+    <h1>BOOKING CONFIRMED</h1>
+    <p class="lead">Thank you, {{ name }}. Your {{ plan_name }} plan request has been recorded.</p>
+    <a class="btn-primary" href="{% url 'home' %}">Return Home</a>
+</div>
+{% endblock %}

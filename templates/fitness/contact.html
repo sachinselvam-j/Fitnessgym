@@ -1,0 +1,69 @@
+{% extends 'fitness/base.html' %}
+
+{% block title %}Fitness Gym | Contact Us{% endblock %}
+
+{% block content %}
+<style>
+    .contact-container {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    .contact-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 40px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    }
+    .contact-card h1 {
+        font-size: 36px;
+        margin-bottom: 24px;
+        color: var(--ink);
+    }
+    .contact-info {
+        margin-top: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .info-group {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+    .info-group label {
+        font-size: 12px;
+        text-transform: uppercase;
+        color: var(--accent-lime);
+        letter-spacing: 1px;
+        font-weight: 600;
+    }
+    .info-group p {
+        font-size: 16px;
+        color: var(--ink);
+        margin: 0;
+    }
+</style>
+
+<div class="contact-container">
+    <div class="contact-card">
+        <h1>CONTACT US</h1>
+        <p class="lead">Connect with our team to start your physical optimization journey.</p>
+        
+        <div class="contact-info">
+            <div class="info-group">
+                <label>Office Address</label>
+                <p>Iconic City, Last Deadend Cut, 5th Street</p>
+            </div>
+            <div class="info-group">
+                <label>Email Address</label>
+                <p>contact@cyberfit.io</p>
+            </div>
+            <div class="info-group">
+                <label>Direct Phone</label>
+                <p>+91 (80) 555-CYBER</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

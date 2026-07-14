@@ -1,0 +1,15 @@
+.venv/
+venv/
+.git_broken_empty/
+.git_blocked_hidden/
+.gitdata/
+gitdata/
+gitdata_blocked/
+repo_meta/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+.DS_Store
+Thumbs.db

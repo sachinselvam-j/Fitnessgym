@@ -1,0 +1,90 @@
+{% extends 'fitness/base.html' %}
+
+{% block title %}Fitness Gym | Memberships{% endblock %}
+
+{% block content %}
+<style>
+    .price-text {
+        font-family: var(--font-display);
+        font-size: 36px;
+        font-weight: 800;
+        color: var(--accent-lime);
+        margin: 16px 0;
+        display: flex;
+        align-items: baseline;
+        gap: 4px;
+    }
+    .price-text span {
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--muted);
+    }
+    .card-featured {
+        border-color: var(--accent-lime);
+        background: linear-gradient(180deg, var(--surface) 0%, rgba(126, 254, 17, 0.03) 100%);
+    }
+    .card-featured::before {
+        opacity: 1 !important;
+    }
+    .membership-features {
+        list-style: none;
+        margin: 24px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        font-size: 14px;
+        color: var(--muted);
+    }
+    .membership-features li {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .membership-features li::before {
+        content: '✓';
+        color: var(--accent-cyan);
+        font-weight: bold;
+    }
+</style>
+
+<h1>MEMBERSHIP PLANS</h1>
+<p class="lead">Choose a plan that fits your training rhythm. You can start simple and upgrade when you need more support.</p>
+
+<section class="grid" aria-label="Membership plans">
+    <article class="card">
+        <h2>BASIC</h2>
+        <div class="price-text">Rs. 999 <span>/ month</span></div>
+        <p>Core access to training floor essentials.</p>
+        <ul class="membership-features">
+            <li>Standard Gym Floor Access</li>
+            <li>Cardio Area Access</li>
+            <li>Locker Room & Shower Access</li>
+        </ul>
+        <a href="{% url 'book_membership' 'basic' %}" class="btn-secondary" style="width: 100%; text-align: center; margin-top: 16px; display: block;">Get Started</a>
+    </article>
+    
+    <article class="card card-featured">
+        <h2 class="accent-text">STANDARD</h2>
+        <div class="price-text" style="color: var(--accent-cyan);">Rs. 1,499 <span>/ month</span></div>
+        <p>The optimal blend of autonomy and coaching.</p>
+        <ul class="membership-features">
+            <li>All Basic Access Tier features</li>
+            <li>Free Access to Group Fitness Classes</li>
+            <li>1x Monthly Professional Fitness Check</li>
+        </ul>
+        <a href="{% url 'book_membership' 'standard' %}" class="btn-primary" style="width: 100%; text-align: center; margin-top: 16px; display: block;">Join Standard</a>
+    </article>
+    
+    <article class="card">
+        <h2>PREMIUM</h2>
+        <div class="price-text">Rs. 2,499 <span>/ month</span></div>
+        <p>Fully coached physical acceleration program.</p>
+        <ul class="membership-features">
+            <li>All Standard Access Tier features</li>
+            <li>1-on-1 Dedicated Trainer Guidance</li>
+            <li>Customized Diet & Nutrition Support</li>
+        </ul>
+        <a href="{% url 'book_membership' 'premium' %}" class="btn-secondary" style="width: 100%; text-align: center; margin-top: 16px; display: block;">Join Premium</a>
+    </article>
+</section>
+{% endblock %}

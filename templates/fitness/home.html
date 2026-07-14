@@ -1,0 +1,136 @@
+{% extends 'fitness/base.html' %}
+
+{% block title %}Fitness Gym | Elite Motion & Strength Training{% endblock %}
+
+{% block content %}
+<style>
+    .home-hero {
+        padding: 80px 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        position: relative;
+    }
+    
+    .hero-tag {
+        font-size: 14px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: var(--accent-cyan);
+        margin-bottom: 20px;
+    }
+    
+    .home-hero h1 {
+        font-size: 80px;
+        font-weight: 800;
+        line-height: 0.9;
+        margin-bottom: 24px;
+        letter-spacing: -2px;
+        text-transform: uppercase;
+    }
+    
+    .home-hero h1 span {
+        display: block;
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.4);
+    }
+    
+    .hero-desc {
+        max-width: 600px;
+        font-size: 18px;
+        line-height: 1.5;
+        color: var(--muted);
+        margin-bottom: 40px;
+    }
+    
+    .hero-actions {
+        display: flex;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .section-title-wrap {
+        margin-top: 80px;
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    .section-title-wrap p {
+        max-width: 500px;
+        margin: 8px auto 0;
+    }
+
+    .program-card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 32px;
+        transition: all 0.3s ease;
+    }
+
+    .program-card:hover {
+        border-color: var(--accent-cyan);
+        transform: translateY(-4px);
+    }
+
+    .program-card h3 {
+        font-family: var(--font-display);
+        font-size: 22px;
+        margin-bottom: 12px;
+        color: var(--ink);
+    }
+
+    .program-card p {
+        font-size: 15px;
+        color: var(--muted);
+        margin-bottom: 0;
+    }
+    
+    @media (max-width: 768px) {
+        .home-hero h1 {
+            font-size: 48px;
+        }
+        .hero-actions {
+            flex-direction: column;
+            width: 100%;
+        }
+        .hero-actions .btn-primary,
+        .hero-actions .btn-secondary {
+            width: 100%;
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="home-hero">
+    <div class="hero-tag">AESTHETIX | Galaxy Motion Edition</div>
+    <h1>FITNESS <span>GYM</span></h1>
+    <p class="hero-desc">Redefining human performance through data-driven motion technology, advanced athletic training, and state-of-the-art conditioning space.</p>
+    <div class="hero-actions">
+        <a href="{% url 'membership' %}" class="btn-primary">Explore Programs</a>
+        <a href="{% url 'contact' %}" class="btn-secondary">Get In Touch</a>
+    </div>
+</div>
+
+<div class="section-title-wrap">
+    <h2>CURATED PROGRAMS</h2>
+    <p>Discover personalized routines engineered to unleash your ultimate physical potential.</p>
+</div>
+
+<div class="grid">
+    <div class="program-card">
+        <h3>STRENGTH</h3>
+        <p>Heavy compound movements, progressive overload modeling, and expert biomechanics support.</p>
+    </div>
+    <div class="program-card">
+        <h3>CARDIO</h3>
+        <p>High-intensity aerobic conditioning, anaerobic capacity expansion, and metabolic scaling.</p>
+    </div>
+    <div class="program-card">
+        <h3>MOBILITY</h3>
+        <p>Joint health, range-of-motion flexibility, injury prevention, and dynamic recovery coaching.</p>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students</title>
+</head>
+<body>
+
+<h1>Students List</h1>
+
+<a href="/">Home</a>
+
+<ul>
+{% for student in students %}
+    <li>{{ student.name }} - {{ student.course }}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
